@@ -127,7 +127,7 @@ cp .env.example .env
 
 ```env
 VITE_API_BASE_URL=https://dev.wenivops.co.kr/services/mandarin
-
+VITE_AI_API_URL=https://dev.wenivops.co.kr/services/openai-api
 VITE_FIREBASE_API_KEY=your_api_key
 VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=your_project_id
